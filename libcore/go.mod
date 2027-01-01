@@ -7,6 +7,7 @@ require (
 	github.com/Banten-IT-Solutions/bits-box-core v1.0.0 // replaced
 	github.com/miekg/dns v1.1.72
 	github.com/oschwald/maxminddb-golang v1.13.1
+	github.com/sagernet/gomobile v0.2.0-beta.2
 	github.com/sagernet/quic-go v0.59.0-sing-box-mod.4
 	github.com/sagernet/sing v0.8.13
 	github.com/sagernet/sing-box v1.0.0 // replaced

@@ -13,7 +13,7 @@ if [ -z "$GOPATH" ]; then
   GOPATH=$(go env GOPATH)
 fi
 
-export GOBIND=gomobile-bits
+export GOBIND="$GOPATH/bin/gobind-bits"
 "$GOPATH"/bin/gomobile-bits bind -v -target=android/arm,android/arm64 -androidapi 21 -trimpath -ldflags='-s -w' -tags=with_gvisor,with_utls,with_clash_api . || exit 1
 rm -r libcore-sources.jar
 
