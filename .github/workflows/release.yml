@@ -43,7 +43,7 @@ jobs:
         run: |
           git -C external/sing-box rev-parse HEAD > deps_status
           git -C external/bits-box-core rev-parse HEAD >> deps_status
-          git ls-remote https://github.com/bitscoid/gomobile.git refs/heads/master >> deps_status
+          git ls-remote https://github.com/SagerNet/gomobile.git refs/heads/master >> deps_status
 
       - name: '💾 Cache LibCore AAR'
         id: cache
@@ -105,7 +105,7 @@ jobs:
         run: |
           git -C external/sing-box rev-parse HEAD > deps_status
           git -C external/bits-box-core rev-parse HEAD >> deps_status
-          git ls-remote https://github.com/bitscoid/gomobile.git refs/heads/master >> deps_status
+          git ls-remote https://github.com/SagerNet/gomobile.git refs/heads/master >> deps_status
 
       - name: '📥 Restore LibCore AAR'
         uses: actions/cache/restore@v6
