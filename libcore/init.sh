@@ -11,7 +11,7 @@ fi
 # Install gomobile
 export GOTOOLCHAIN=${GOTOOLCHAIN:-auto}
 if [ ! -f "$GOPATH/bin/gomobile-bits" ]; then
-    git clone --branch master https://github.com/bitscoid/gomobile.git gomobile
+    git clone --branch master https://github.com/SagerNet/gomobile.git gomobile
     pushd gomobile
     pushd cmd
     pushd gomobile
